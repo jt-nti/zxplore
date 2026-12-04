@@ -23,8 +23,8 @@
 		"ghcr.io/devcontainers/features/java:1": {
 			"installGradle": true,
 			"installMaven": false,
-			"version": "21.0.11",
-			"jdkDistro": "tem"
+			"version": "21",
+			"jdkDistro": "sem"
 		},
 		"ghcr.io/devcontainers/features/node:1": {
 			"nodeGypDependencies": true,
@@ -99,9 +99,9 @@
 			},
 			// Add the IDs of extensions you want installed when the container is created.
 			"extensions": [
-				"Zowe.vscode-extension-for-zowe@3.5.1",
-				"Zowe.cics-extension-for-zowe@3.21.0",
-				"IBM.zopeneditor@6.6.0",
+				"zowe.vscode-extension-for-zowe@3.6.1",
+				"zowe.cics-extension-for-zowe@3.23.2",
+				"ibm.zopeneditor@6.9.0",
 				"vscjava.vscode-java-pack",
 				"vscjava.vscode-gradle",
 				"redhat.vscode-yaml"
